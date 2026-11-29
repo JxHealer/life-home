@@ -1,18 +1,6 @@
 {
-    "updatedAt":  "2026-11-29T16:29:44.9566172+08:00",
+    "updatedAt":  "2026-11-30T06:09:55.6992959+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-clefable-smrd-2026",
-                       "title":  "皮可西 極致超級團體戰日",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-28T14:00:00+08:00",
-                       "end":  "2026-11-28T17:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "首次：超級皮可西 ✨，可升到「超級頂尖級」並學會「月亮之力＋」"
-                   },
                    {
                        "id":  "pikmin-kobe-party-walk-2026",
                        "title":  "步步通神戶！官方 Party Walk",
@@ -87,15 +75,15 @@
                    },
                    {
                        "id":  "pogo-max-battle-day-2026-12-05",
-                       "title":  "極巨對戰日（12 月）",
+                       "title":  "超極巨化千面避役 極巨對戰日",
                        "category":  "pogo",
                        "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-12-05T00:00:00+08:00",
-                       "end":  "2026-12-05T23:59:00+08:00",
-                       "allDay":  true,
+                       "region":  "global",
+                       "start":  "2026-12-05T14:00:00+08:00",
+                       "end":  "2026-12-05T17:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "12/5（六）極巨對戰日，主角與時間尚未公布"
+                       "highlight":  "首次可遇到異色超極巨化千面避役｜14:00–17:00 所有能量點都是超極巨對戰"
                    },
                    {
                        "id":  "pogo-observatory-toyohashi-2026",
@@ -113,25 +101,13 @@
                        "id":  "pogo-tropical-paradise-2026",
                        "title":  "熱帶樂園 Tropical Paradise",
                        "category":  "pogo",
-                       "status":  "unverified",
+                       "status":  "verified",
                        "region":  "global",
                        "start":  "2026-12-01T10:00:00+08:00",
                        "end":  "2026-12-07T20:00:00+08:00",
                        "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "細節還沒公布"
-                   },
-                   {
-                       "id":  "pikmin-familymart-taiwan-2026",
-                       "title":  "Pikmin Bloom 五週年 × 全家便利商店",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "taiwan",
-                       "start":  "2026-11-10T00:00:00+08:00",
-                       "end":  "2026-12-07T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
+                       "highlight":  "首次登場：拳海參 ✨｜3 星團戰拳海參｜Mega 呆殼獸可達超級最大等級"
                    },
                    {
                        "id":  "pikmin-5th-snack-2026",
@@ -146,6 +122,30 @@
                        "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
                    },
                    {
+                       "id":  "pikmin-familymart-taiwan-2026",
+                       "title":  "Pikmin Bloom 五週年 × 全家便利商店",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "taiwan",
+                       "start":  "2026-11-10T00:00:00+08:00",
+                       "end":  "2026-12-07T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
+                   },
+                   {
+                       "id":  "pikmin-secret-caves-2026",
+                       "title":  "新玩法「神秘洞窟」上線",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-09T09:00:00+08:00",
+                       "end":  "2026-12-09T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "等級 20 解鎖：派皮克敏下洞窟打原生生物、收集寶物"
+                   },
+                   {
                        "id":  "pogo-pc-bangkok-opening-2026",
                        "title":  "Pokémon Center 曼谷開幕紀念活動（泰國限定）",
                        "category":  "pogo",
@@ -156,6 +156,18 @@
                        "allDay":  false,
                        "tzName":  "曼谷",
                        "highlight":  null
+                   },
+                   {
+                       "id":  "pogo-cd-2026-12",
+                       "title":  "12 月社群日：2026 年社群日主角回顧（兩天）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-12T14:00:00+08:00",
+                       "end":  "2026-12-13T17:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "12/12、12/13 每天 14:00–17:00｜今年所有社群日主角回歸，可學特別招式"
                    },
                    {
                        "id":  "pikmin-lotte-busan-2026",
@@ -182,16 +194,28 @@
                        "highlight":  "免費！異色未知圖騰 N／R／U＋2 個限時調查"
                    },
                    {
-                       "id":  "pogo-cd-2026-12",
-                       "title":  "12 月社群日（兩天）",
-                       "category":  "pogo",
+                       "id":  "pikmin-cd-oxalis-2026-12",
+                       "title":  "Pikmin Bloom 12 月社群日：酢漿草",
+                       "category":  "pikmin",
                        "status":  "verified",
-                       "region":  "overseas",
+                       "region":  "global",
                        "start":  "2026-12-12T00:00:00+08:00",
                        "end":  "2026-12-13T23:59:00+08:00",
                        "allDay":  true,
                        "tzName":  null,
-                       "highlight":  "12/12（六）–12/13（日）社群日，寶可夢與時間尚未公布"
+                       "highlight":  "種酢漿草｜走 10,000 步拿徽章"
+                   },
+                   {
+                       "id":  "pogo-champions-celebration-2026",
+                       "title":  "《Pokémon Champions》聯名活動",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-08T10:00:00+08:00",
+                       "end":  "2026-12-14T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "5 星輪替：拉帝亞斯、拉帝歐斯、席多藍恩、聖劍士三劍客、雷吉艾勒奇、雷吉鐸拉戈｜補給站較易遇到變隱龍"
                    },
                    {
                        "id":  "pogo-minior-geminids-2026",
@@ -228,6 +252,18 @@
                        "allDay":  false,
                        "tzName":  "香港",
                        "highlight":  "香港麥當勞補給站轉盤：每週換一隻戴派對帽的寶可夢（皮卡丘→妙蛙種子→小火龍→傑尼龜→伊布）"
+                   },
+                   {
+                       "id":  "pogo-choose-path-2026-12",
+                       "title":  "自選限時調查（夢途漫漫）第 1 週",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-15T10:00:00+08:00",
+                       "end":  "2026-12-21T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "三選一：探索／捕捉／對戰 路線的限時調查"
                    },
                    {
                        "id":  "pogo-hatch-day-2026-12-26",
@@ -275,7 +311,19 @@
                        "end":  "2026-12-31T23:59:00+08:00",
                        "allDay":  true,
                        "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→？→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
+                   },
+                   {
+                       "id":  "pikmin-holiday-2026",
+                       "title":  "佳節活動：手搖鈴飾品皮克敏",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-01T00:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
                        "id":  "pikmin-walkanytime-oceanexpo-2026",
@@ -288,6 +336,18 @@
                        "allDay":  false,
                        "tzName":  "沖繩",
                        "highlight":  null
+                   },
+                   {
+                       "id":  "pogo-cd-classic-2027-01-02",
+                       "title":  "經典社群日（1 月）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-01-02T00:00:00+08:00",
+                       "end":  "2027-01-02T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "1/2（六）經典社群日，主角與時間尚未公布"
                    },
                    {
                        "id":  "pogo-festival-walk-hk-2026",
@@ -326,6 +386,30 @@
                        "highlight":  "紅色照片鈕扣徽章（老佛爺標誌）｜走 2,000 步拿明信片＋2025 裝飾金色花苗"
                    },
                    {
+                       "id":  "pogo-go-pass-dec-2026",
+                       "title":  "GO Pass：12 月",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-12-01T10:00:00+08:00",
+                       "end":  "2027-01-05T10:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "免費版就有酋雷姆相遇 ✨＋神奇糖果 XL、特級對戰入場券、幸運蛋"
+                   },
+                   {
+                       "id":  "pogo-super-mega-raid-day-2027-01-09",
+                       "title":  "極致超級團體戰日（1 月）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-01-09T00:00:00+08:00",
+                       "end":  "2027-01-09T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "1/9（六）極致超級團體戰日，主角與時間尚未公布"
+                   },
+                   {
                        "id":  "pogo-run30-thailand-2027",
                        "title":  "Pokémon RUN 30 泰國場（現場限定）",
                        "category":  "pogo",
@@ -336,6 +420,18 @@
                        "allDay":  true,
                        "tzName":  "曼谷",
                        "highlight":  "免費！異色未知圖騰 N／R／U＋2 個限時調查"
+                   },
+                   {
+                       "id":  "pikmin-seedling-boost-2026",
+                       "title":  "花苗加成（迎接神秘洞窟）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-11-25T10:00:00+08:00",
+                       "end":  "2027-01-19T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "探測器每次保證 2 株花苗｜花苗成長快 10%"
                    },
                    {
                        "id":  "pogo-run30-hongkong-2027",
