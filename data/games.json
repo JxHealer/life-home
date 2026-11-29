@@ -1,54 +1,6 @@
 {
-    "updatedAt":  "2026-11-25T07:40:37.4670345+08:00",
+    "updatedAt":  "2026-11-29T16:29:44.9566172+08:00",
     "events":  [
-                   {
-                       "id":  "pikmin-nintendo-ny-2026",
-                       "title":  "Nintendo 紐約店 地點挑戰：皮克敏 4 宇宙船飾品（現場限定）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-12T00:00:00-05:00",
-                       "end":  "2026-11-25T21:00:00-05:00",
-                       "allDay":  false,
-                       "tzName":  "紐約",
-                       "highlight":  "到店走 1,000 步 → 金色花苗：皮克敏 4 宇宙船飾品皮克敏"
-                   },
-                   {
-                       "id":  "pikmin-nintendo-sf-2026",
-                       "title":  "Nintendo 舊金山店 地點挑戰：皮克敏 4 宇宙船飾品（現場限定）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-12T00:00:00-08:00",
-                       "end":  "2026-11-25T21:00:00-08:00",
-                       "allDay":  false,
-                       "tzName":  "舊金山",
-                       "highlight":  "到店走 1,000 步 → 金色花苗：皮克敏 4 宇宙船飾品皮克敏"
-                   },
-                   {
-                       "id":  "pikmin-dcc-party-walk-2026",
-                       "title":  "Dutch Comic Con Party Walk（全球可參加）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-16T07:30:00+08:00",
-                       "end":  "2026-11-26T06:30:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "✅ 台灣可參加！一起走路拿活動限定明信片"
-                   },
-                   {
-                       "id":  "pikmin-kobe-preview-mushroom-2026",
-                       "title":  "大型節慶蘑菇搶先試玩（免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-25T09:00:00+09:00",
-                       "end":  "2026-11-26T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "日本",
-                       "highlight":  "免費！所有人都能打的大型節慶蘑菇，沒有人數上限"
-                   },
                    {
                        "id":  "pogo-clefable-smrd-2026",
                        "title":  "皮可西 極致超級團體戰日",
@@ -98,18 +50,6 @@
                        "highlight":  "異色海星星、小灰怪機率提高｜超級團體戰：超級大針蜂、黑魯加、勾魂眼、雷電獸"
                    },
                    {
-                       "id":  "pikmin-5th-anniversary-2026",
-                       "title":  "Pikmin Bloom 五週年：玩具珠寶飾品皮克敏",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-01T00:00:00+08:00",
-                       "end":  "2026-11-30T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "新：五週年玩具珠寶飾品皮克敏（8 款）｜回歸：繁花禮盒、杯子蛋糕"
-                   },
-                   {
                        "id":  "pikmin-5th-community-week-2026",
                        "title":  "五週年紀念社群週",
                        "category":  "pikmin",
@@ -120,6 +60,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "補拿 5–10 月種花徽章｜走 30,000 步拿五週年徽章｜全收集挑戰金色棒球外套"
+                   },
+                   {
+                       "id":  "pikmin-5th-anniversary-2026",
+                       "title":  "Pikmin Bloom 五週年：玩具珠寶飾品皮克敏",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-11-01T00:00:00+08:00",
+                       "end":  "2026-11-30T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "新：五週年玩具珠寶飾品皮克敏（8 款）｜回歸：繁花禮盒、杯子蛋糕"
                    },
                    {
                        "id":  "pogo-go-pass-nov-2026",
@@ -146,6 +98,18 @@
                        "highlight":  "12/5（六）極巨對戰日，主角與時間尚未公布"
                    },
                    {
+                       "id":  "pogo-observatory-toyohashi-2026",
+                       "title":  "寶可夢天文台 × Pokémon GO：豐橋場（背景皮皮）",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "overseas",
+                       "start":  "2026-09-21T09:00:00+09:00",
+                       "end":  "2026-12-06T17:00:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "日本",
+                       "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮"
+                   },
+                   {
                        "id":  "pogo-tropical-paradise-2026",
                        "title":  "熱帶樂園 Tropical Paradise",
                        "category":  "pogo",
@@ -158,18 +122,6 @@
                        "highlight":  "細節還沒公布"
                    },
                    {
-                       "id":  "pikmin-5th-snack-2026",
-                       "title":  "五週年紀念零食飾品皮克敏（任務活動）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-10T00:00:00+08:00",
-                       "end":  "2026-12-07T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
-                   },
-                   {
                        "id":  "pikmin-familymart-taiwan-2026",
                        "title":  "Pikmin Bloom 五週年 × 全家便利商店",
                        "category":  "pikmin",
@@ -180,6 +132,18 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
+                   },
+                   {
+                       "id":  "pikmin-5th-snack-2026",
+                       "title":  "五週年紀念零食飾品皮克敏（任務活動）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-11-10T00:00:00+08:00",
+                       "end":  "2026-12-07T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
                    },
                    {
                        "id":  "pogo-pc-bangkok-opening-2026",
