@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "TPBL 2026-27",
   "sourceUrl": "https://tpbl.basketball/schedule",
-  "updatedAt": "2026-11-29 06:41",
+  "updatedAt": "2026-11-30 11:16",
   "games": [
     {
       "id": "tpbl-27542",
@@ -348,6 +348,17 @@
       "venue": "臺中洲際迷你蛋",
       "status": "scheduled",
       "ticket": "https://ticket.ibon.com.tw/ActivityInfo/Details/39985"
+    },
+    {
+      "id": "tpbl-38278",
+      "code": "G4",
+      "stage": "例行賽",
+      "start": "2026-12-17T19:00:00+08:00",
+      "home": "新北中信特攻",
+      "away": "臺北台新戰神",
+      "venue": "新莊體育館",
+      "status": "scheduled",
+      "ticket": "https://tix.ctbcsports.com/DEA/UTK0101_"
     },
     {
       "id": "tpbl-27572",

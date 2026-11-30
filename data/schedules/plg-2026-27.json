@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "P. LEAGUE+ 2026-27",
   "sourceUrl": "https://pleagueofficial.com/schedule-regular-season/2026-27",
-  "updatedAt": "2026-11-29 06:41",
+  "updatedAt": "2026-11-30 11:16",
   "games": [
     {
       "id": "plg-723",
@@ -109,7 +109,9 @@
       "home": "桃園璞園領航猿",
       "away": "台鋼獵鷹",
       "venue": "桃園市立綜合體育館",
-      "status": "scheduled"
+      "status": "final",
+      "as": 87,
+      "hs": 98
     },
     {
       "id": "plg-732",
