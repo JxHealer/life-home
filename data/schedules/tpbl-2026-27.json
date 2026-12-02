@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "TPBL 2026-27",
   "sourceUrl": "https://tpbl.basketball/schedule",
-  "updatedAt": "2026-12-01 18:35",
+  "updatedAt": "2026-12-03 01:21",
   "games": [
     {
       "id": "tpbl-27542",
@@ -247,7 +247,9 @@
       "home": "新北國王",
       "away": "臺北台新戰神",
       "venue": "新莊體育館",
-      "status": "scheduled",
+      "status": "final",
+      "hs": 104,
+      "as": 99,
       "ticket": "https://newtaipeikings.kktix.cc/events/o3s9df61"
     },
     {
