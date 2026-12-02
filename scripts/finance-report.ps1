@@ -21,6 +21,8 @@ if ($Mode -eq "open" -and -not $Test) {
     if ((Test-Path $SentPath) -and ((Get-Content $SentPath -Raw | ConvertFrom-Json).open -eq $todayKey)) { Write-Host "今天的開盤報告已經發過了"; exit 0 }
     $openAt = [DateTimeOffset]::new($nowTw.Year, $nowTw.Month, $nowTw.Day, 9, 5, 0, [TimeSpan]::FromHours(8))
     $wait = ($openAt - $nowTw).TotalMinutes
+    # GitHub 排程有時會晚好幾個小時，過了中午才跑就不發「開盤」報告（收盤報告會接手）
+    if ($nowTw.Hour -ge 12) { Write-Host "已經過中午（GitHub 排程太晚才跑），不發開盤報告"; exit 0 }
     if ($wait -gt 20) { Write-Host "還沒開盤（還有 $([math]::Round($wait)) 分鐘），交給下一次排程"; exit 0 }
     if ($wait -gt 0) { Write-Host "等到 09:05 再抓價格"; Start-Sleep -Seconds ([int]($wait * 60)); $nowTw = [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(8)) }
 }
