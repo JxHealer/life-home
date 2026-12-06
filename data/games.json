@@ -1,18 +1,6 @@
 {
-    "updatedAt":  "2026-12-06T10:58:47.5588722+08:00",
+    "updatedAt":  "2026-12-07T06:06:52.1618769+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-max-battle-day-2026-12-05",
-                       "title":  "超極巨化千面避役 極巨對戰日",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-05T14:00:00+08:00",
-                       "end":  "2026-12-05T17:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "首次可遇到異色超極巨化千面避役｜14:00–17:00 所有能量點都是超極巨對戰"
-                   },
                    {
                        "id":  "pogo-observatory-toyohashi-2026",
                        "title":  "寶可夢天文台 × Pokémon GO：豐橋場（背景皮皮）",
@@ -38,18 +26,6 @@
                        "highlight":  "首次登場：拳海參 ✨｜3 星團戰拳海參｜Mega 呆殼獸可達超級最大等級"
                    },
                    {
-                       "id":  "pikmin-5th-snack-2026",
-                       "title":  "五週年紀念零食飾品皮克敏（任務活動）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-10T00:00:00+08:00",
-                       "end":  "2026-12-07T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
-                   },
-                   {
                        "id":  "pikmin-familymart-taiwan-2026",
                        "title":  "Pikmin Bloom 五週年 × 全家便利商店",
                        "category":  "pikmin",
@@ -60,6 +36,18 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
+                   },
+                   {
+                       "id":  "pikmin-5th-snack-2026",
+                       "title":  "五週年紀念零食飾品皮克敏（任務活動）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-11-10T00:00:00+08:00",
+                       "end":  "2026-12-07T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
                    },
                    {
                        "id":  "pikmin-secret-caves-2026",
@@ -159,15 +147,27 @@
                    },
                    {
                        "id":  "pogo-raid-day-2026-12-19",
-                       "title":  "團體戰日（12 月）",
+                       "title":  "複製特別團體戰日（裝甲超夢）",
                        "category":  "pogo",
                        "status":  "verified",
-                       "region":  "overseas",
+                       "region":  "global",
                        "start":  "2026-12-19T00:00:00+08:00",
                        "end":  "2026-12-19T23:59:00+08:00",
                        "allDay":  true,
                        "tzName":  null,
-                       "highlight":  "12/19（六）團體戰日，頭目與時間尚未公布"
+                       "highlight":  "14:00–17:00 5 星：裝甲超夢（會精神擊破）｜其他時段：複製皮卡丘、妙蛙花、噴火龍、水箭龜"
+                   },
+                   {
+                       "id":  "pogo-indonesia-journey-2026",
+                       "title":  "皮卡丘印尼之旅 2026（Pikachu\u0027s Indonesia Journey）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-10T10:00:00+07:00",
+                       "end":  "2026-12-20T20:00:00+07:00",
+                       "allDay":  false,
+                       "tzName":  "雅加達",
+                       "highlight":  "穿蠟染襯衫的皮卡丘 ✨、美錄坦｜雅加達 Central Park Mall 團體戰有雅加達背卡"
                    },
                    {
                        "id":  "pogo-mcd-hk-2026",
@@ -195,15 +195,15 @@
                    },
                    {
                        "id":  "pogo-hatch-day-2026-12-26",
-                       "title":  "孵化日（12 月）",
+                       "title":  "鈴鐺響孵化日",
                        "category":  "pogo",
                        "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-12-26T00:00:00+08:00",
-                       "end":  "2026-12-26T23:59:00+08:00",
-                       "allDay":  true,
+                       "region":  "global",
+                       "start":  "2026-12-26T11:00:00+08:00",
+                       "end":  "2026-12-26T17:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "12/26（六）孵化日，主角與時間尚未公布"
+                       "highlight":  "11:00–17:00｜2 公里蛋容易孵出鈴鐺響，異色機率提高"
                    },
                    {
                        "id":  "pikmin-vivocity-sg-2026",
@@ -219,15 +219,15 @@
                    },
                    {
                        "id":  "pogo-winter-holiday-2026",
-                       "title":  "冬日佳節 2026",
+                       "title":  "冬日假期 2026",
                        "category":  "pogo",
-                       "status":  "unverified",
+                       "status":  "verified",
                        "region":  "global",
                        "start":  "2026-12-22T10:00:00+08:00",
                        "end":  "2026-12-28T20:00:00+08:00",
                        "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "細節還沒公布"
+                       "highlight":  "首次：假日服飾的蔓藤怪、帕底亞烏波 ✨｜首次異色：小炭仔｜超級冰鬼護可升「超級頂尖級」"
                    },
                    {
                        "id":  "pikmin-holiday-2026",
@@ -254,6 +254,18 @@
                        "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
+                       "id":  "pogo-duolingo-2026",
+                       "title":  "Pokémon GO × Duolingo 聯名",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-11-17T09:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
+                   },
+                   {
                        "id":  "pikmin-walkanytime-oceanexpo-2026",
                        "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
                        "category":  "pikmin",
@@ -264,6 +276,18 @@
                        "allDay":  false,
                        "tzName":  "沖繩",
                        "highlight":  null
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-hakodate-2026",
+                       "title":  "漫步各地迷你活動：北海道 函館元町地區（免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-07T09:00:00+09:00",
+                       "end":  "2026-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "函館",
+                       "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
@@ -386,6 +410,18 @@
                        "highlight":  "讀賣樂園園內團體戰：PokéPark 背卡急凍鳥"
                    },
                    {
+                       "id":  "pogo-summer-splash-2026",
+                       "title":  "Summer Splash 夏日活動（南半球限定）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-07T10:00:00+08:00",
+                       "end":  "2027-01-31T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "免費限時調查：可達鴨、瑪力露、戴派對帽的傑尼龜｜4 個城市另有尋寶活動"
+                   },
+                   {
                        "id":  "pogo-go-tour-2027-kaohsiung",
                        "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
                        "category":  "pogo",
@@ -395,7 +431,7 @@
                        "end":  "2027-02-21T23:59:00+08:00",
                        "allDay":  true,
                        "tzName":  null,
-                       "highlight":  null
+                       "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
                    },
                    {
                        "id":  "pogo-go-tour-2027-global",
@@ -403,11 +439,11 @@
                        "category":  "pogo",
                        "status":  "verified",
                        "region":  "global",
-                       "start":  "2027-02-27T00:00:00+08:00",
-                       "end":  "2027-02-28T23:59:00+08:00",
-                       "allDay":  true,
+                       "start":  "2027-02-27T10:00:00+08:00",
+                       "end":  "2027-02-28T18:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  null
+                       "highlight":  "每天 10:00–18:00，免費可玩｜首次：屬性：空、銀伴戰獸｜5 星：屬性：空、四隻卡璞、露奈雅拉（六）、索爾迦雷歐（日）"
                    },
                    {
                        "id":  "pogo-observatory-nagasaki-2026",
@@ -456,6 +492,18 @@
                        "allDay":  true,
                        "tzName":  "日本",
                        "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮（預估）"
+                   },
+                   {
+                       "id":  "pogo-ana-blue-jet-2026",
+                       "title":  "ANA 藍色寶可夢彩繪機 × Pokémon GO（日本機場第 3 階段）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-11T13:00:00+09:00",
+                       "end":  "2027-08-31T20:00:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "日本",
+                       "highlight":  "機場團體戰：藍色彩繪機背卡的傑尼龜 ✨｜到機場可領限時調查"
                    }
                ]
 }
