@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "TPBL 2026-27",
   "sourceUrl": "https://tpbl.basketball/schedule",
-  "updatedAt": "2026-12-05 11:30",
+  "updatedAt": "2026-12-06 11:07",
   "games": [
     {
       "id": "tpbl-27542",
@@ -273,7 +273,9 @@
       "home": "高雄全家海神",
       "away": "桃園台啤永豐雲豹",
       "venue": "高雄巨蛋",
-      "status": "scheduled",
+      "status": "final",
+      "hs": 143,
+      "as": 102,
       "ticket": "https://www.famiticket.com.tw/Home/Activity/Info/MABvAE4ALwBxAEkAcQB3ADkAawB0AHUASgBlAGwAZwA3AGkAOQBsAEwAQQBmAFQAVgBrAHQAegBpAEQARQBFAFUAawBFADgAbgBUAGEAcwA1AE8AOAA9AA2"
     },
     {
@@ -284,7 +286,9 @@
       "home": "新竹御嵿攻城獅",
       "away": "臺北台新戰神",
       "venue": "新竹縣體育館",
-      "status": "scheduled",
+      "status": "final",
+      "hs": 96,
+      "as": 92,
       "ticket": "https://tixcraft.com/activity/detail/26_lioneers"
     },
     {
