@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-03T12:10:42.4380595+08:00",
+    "updatedAt":  "2026-12-06T10:58:07.4840694+08:00",
     "events":  [
                    {
                        "id":  "pogo-max-battle-day-2026-12-05",
@@ -230,18 +230,6 @@
                        "highlight":  "細節還沒公布"
                    },
                    {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
-                   },
-                   {
                        "id":  "pikmin-holiday-2026",
                        "title":  "佳節活動：手搖鈴飾品皮克敏",
                        "category":  "pikmin",
@@ -252,6 +240,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
+                   },
+                   {
+                       "id":  "pogo-december-schedule-2026",
+                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "global",
+                       "start":  "2026-12-01T00:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pikmin-walkanytime-oceanexpo-2026",
@@ -410,6 +410,18 @@
                        "highlight":  null
                    },
                    {
+                       "id":  "pogo-observatory-nagasaki-2026",
+                       "title":  "寶可夢天文台 × Pokémon GO：長崎場（背景皮皮）",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "overseas",
+                       "start":  "2026-12-25T00:00:00+09:00",
+                       "end":  "2027-02-28T23:59:00+09:00",
+                       "allDay":  true,
+                       "tzName":  "日本",
+                       "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮（預估）"
+                   },
+                   {
                        "id":  "pikmin-jr-tokaido-2026",
                        "title":  "東海道新幹線：與皮克敏一起車站漫步",
                        "category":  "pikmin",
@@ -432,6 +444,18 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  null
+                   },
+                   {
+                       "id":  "pogo-observatory-tottori-2027",
+                       "title":  "寶可夢天文台 × Pokémon GO：鳥取場（背景皮皮）",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "overseas",
+                       "start":  "2027-04-02T00:00:00+09:00",
+                       "end":  "2027-05-23T23:59:00+09:00",
+                       "allDay":  true,
+                       "tzName":  "日本",
+                       "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮（預估）"
                    }
                ]
 }
