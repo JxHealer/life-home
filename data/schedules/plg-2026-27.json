@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "P. LEAGUE+ 2026-27",
   "sourceUrl": "https://pleagueofficial.com/schedule-regular-season/2026-27",
-  "updatedAt": "2026-12-06 11:07",
+  "updatedAt": "2026-12-07 11:13",
   "games": [
     {
       "id": "plg-723",
@@ -133,7 +133,9 @@
       "home": "方舟",
       "away": "桃園璞園領航猿",
       "venue": "新竹市立體育館",
-      "status": "scheduled"
+      "status": "final",
+      "as": 84,
+      "hs": 96
     },
     {
       "id": "plg-733",
