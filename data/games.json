@@ -1,18 +1,6 @@
 {
-    "updatedAt":  "2026-12-07T06:06:52.1618769+08:00",
+    "updatedAt":  "2026-12-07T19:45:42.3025970+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-observatory-toyohashi-2026",
-                       "title":  "寶可夢天文台 × Pokémon GO：豐橋場（背景皮皮）",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "overseas",
-                       "start":  "2026-09-21T09:00:00+09:00",
-                       "end":  "2026-12-06T17:00:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "日本",
-                       "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮"
-                   },
                    {
                        "id":  "pogo-tropical-paradise-2026",
                        "title":  "熱帶樂園 Tropical Paradise",
@@ -26,18 +14,6 @@
                        "highlight":  "首次登場：拳海參 ✨｜3 星團戰拳海參｜Mega 呆殼獸可達超級最大等級"
                    },
                    {
-                       "id":  "pikmin-familymart-taiwan-2026",
-                       "title":  "Pikmin Bloom 五週年 × 全家便利商店",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "taiwan",
-                       "start":  "2026-11-10T00:00:00+08:00",
-                       "end":  "2026-12-07T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
-                   },
-                   {
                        "id":  "pikmin-5th-snack-2026",
                        "title":  "五週年紀念零食飾品皮克敏（任務活動）",
                        "category":  "pikmin",
@@ -48,6 +24,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "完成 50 個任務拿金色花苗，長出 7 款五週年零食飾品皮克敏（台灣改到全家特殊地點拿）"
+                   },
+                   {
+                       "id":  "pikmin-familymart-taiwan-2026",
+                       "title":  "Pikmin Bloom 五週年 × 全家便利商店",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "taiwan",
+                       "start":  "2026-11-10T00:00:00+08:00",
+                       "end":  "2026-12-07T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "到全家門市下滑特殊地點：五週年零食金色花苗＋明信片｜同一地點每 7 天 1 次"
                    },
                    {
                        "id":  "pikmin-secret-caves-2026",
@@ -194,6 +182,18 @@
                        "highlight":  "三選一：探索／捕捉／對戰 路線的限時調查"
                    },
                    {
+                       "id":  "pikmin-hk-winter-miniwalk-2026",
+                       "title":  "香港冬日 MINI WALK（尖沙咀・免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-11T11:00:00+08:00",
+                       "end":  "2026-12-21T21:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  "香港",
+                       "highlight":  "6 個特殊地點拿金色花苗＋走 2,000 步拿紅色照片鈕扣徽章金色花苗"
+                   },
+                   {
                        "id":  "pogo-hatch-day-2026-12-26",
                        "title":  "鈴鐺響孵化日",
                        "category":  "pogo",
@@ -230,6 +230,18 @@
                        "highlight":  "首次：假日服飾的蔓藤怪、帕底亞烏波 ✨｜首次異色：小炭仔｜超級冰鬼護可升「超級頂尖級」"
                    },
                    {
+                       "id":  "pogo-duolingo-2026",
+                       "title":  "Pokémon GO × Duolingo 聯名",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-11-17T09:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
+                   },
+                   {
                        "id":  "pikmin-holiday-2026",
                        "title":  "佳節活動：手搖鈴飾品皮克敏",
                        "category":  "pikmin",
@@ -252,18 +264,6 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
-                   },
-                   {
-                       "id":  "pogo-duolingo-2026",
-                       "title":  "Pokémon GO × Duolingo 聯名",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-17T09:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
                    },
                    {
                        "id":  "pikmin-walkanytime-oceanexpo-2026",
