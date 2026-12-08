@@ -16,6 +16,14 @@ $tw = [TimeSpan]::FromHours(8)
 $now = [DateTimeOffset]::UtcNow.ToOffset($tw)
 $today = $now.Date
 $week = "日一二三四五六"
+$SentPath = Join-Path $PSScriptRoot "../data/games-sent.json"
+$todayKey = $now.ToString("yyyy-MM-dd")
+
+# 電腦和 GitHub 都會執行，一天只發一則；GitHub 拖到半夜才跑的也不發（早上會再跑）
+if (-not $Test -and -not $DryRun) {
+    if ($now.Hour -lt 6) { Write-Host "還沒早上 6 點，不發送"; exit 0 }
+    if ((Test-Path $SentPath) -and ((Get-Content $SentPath -Raw -Encoding UTF8 | ConvertFrom-Json).day -eq "d$todayKey")) { Write-Host "今天已經發過，不重複發送"; exit 0 }
+}
 $data = Get-Content $File -Raw -Encoding UTF8 | ConvertFrom-Json
 
 $cats = [ordered]@{
@@ -89,7 +97,7 @@ foreach ($c in $cats.Keys) {
     if ($soon -gt 0) { $desc += "，其中 **$soon 個今明兩天結束**" }
     $desc += "`n時間都是台灣時間。"
     if ($warn) { $desc += "`n`n$warn" }
-    $desc += "`n`n☁️ 雲端通知"
+    $desc += "`n`n$(if ($env:LIFE_PC) { "💻 電腦通知" } else { "☁️ 雲端通知" })"
     $prefix = if ($Test) { "🧪【測試】" } else { "" }
     $title = "$prefix$($info.icon) 今日$($info.name)活動｜$dayText"
     $fields = @($fields | Select-Object -First 25)
@@ -104,3 +112,4 @@ foreach ($c in $cats.Keys) {
     $sent++
 }
 if ($sent -eq 0) { Write-Host "今天沒有進行中的遊戲活動，不發通知" }
+if (-not $Test -and -not $DryRun) { [System.IO.File]::WriteAllText($SentPath, (@{ day = "d$todayKey" } | ConvertTo-Json), (New-Object System.Text.UTF8Encoding($false))) }

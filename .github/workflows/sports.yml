@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 用最新的發送紀錄，避免和電腦重複發
 
       - name: 從官網更新賽程
         shell: pwsh
@@ -49,3 +51,12 @@ jobs:
           DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
         run: |
           if ("${{ inputs.test }}" -eq "true" -or "${{ github.event_name }}" -eq "push") { ./scripts/sports-daily.ps1 -Test } else { ./scripts/sports-daily.ps1 }
+
+      - name: 記錄今天已發送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sports-sent.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "記錄已發送的球賽日報"
+          git pull --rebase -q && git push

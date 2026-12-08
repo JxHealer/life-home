@@ -16,9 +16,12 @@ $nowTw = [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(8))
 $todayKey = $nowTw.ToString("yyyyMMdd")
 $SentPath = Join-Path $PSScriptRoot "../data/finance-sent.json"
 
+$sentLog = @{ open = ""; close = "" }
+if (Test-Path $SentPath) { $j = Get-Content $SentPath -Raw -Encoding UTF8 | ConvertFrom-Json; $sentLog.open = "$($j.open)"; $sentLog.close = "$($j.close)" }
+# 電腦和 GitHub 都會執行，開盤、收盤一天各只發一則
 # 開盤報告一天排兩次（GitHub 常晚到），只發第一則；09:05 前就等一下，太早就略過交給下一次
 if ($Mode -eq "open" -and -not $Test) {
-    if ((Test-Path $SentPath) -and ((Get-Content $SentPath -Raw | ConvertFrom-Json).open -eq $todayKey)) { Write-Host "今天的開盤報告已經發過了"; exit 0 }
+    if ($sentLog.open -eq $todayKey) { Write-Host "今天的開盤報告已經發過了"; exit 0 }
     $openAt = [DateTimeOffset]::new($nowTw.Year, $nowTw.Month, $nowTw.Day, 9, 5, 0, [TimeSpan]::FromHours(8))
     $wait = ($openAt - $nowTw).TotalMinutes
     # GitHub 排程有時會晚好幾個小時，過了中午才跑就不發「開盤」報告（收盤報告會接手）
@@ -28,9 +31,11 @@ if ($Mode -eq "open" -and -not $Test) {
 }
 # 收盤報告：13:33 前先等一下，讓證交所的收盤價出來
 if ($Mode -eq "close" -and -not $Test) {
+    if ($sentLog.close -eq $todayKey) { Write-Host "今天的收盤報告已經發過了"; exit 0 }
     $closeAt = [DateTimeOffset]::new($nowTw.Year, $nowTw.Month, $nowTw.Day, 13, 33, 0, [TimeSpan]::FromHours(8))
     $wait = ($closeAt - $nowTw).TotalMinutes
-    if ($wait -gt 0 -and $wait -le 20) { Start-Sleep -Seconds ([int]($wait * 60)); $nowTw = [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(8)) }
+    if ($wait -gt 20) { Write-Host "還沒收盤（GitHub 昨天的排程拖到今天才跑），不發收盤報告"; exit 0 }
+    if ($wait -gt 0) { Start-Sleep -Seconds ([int]($wait * 60)); $nowTw = [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(8)) }
 }
 
 # 台股慣例：漲紅、跌綠
@@ -102,6 +107,7 @@ Send-Discord -Channel finance -Color $color `
     -Description "$note`n$summary`n資料來源：臺灣證券交易所、Yahoo 財經" `
     -Fields $fields
 Write-Host "已送出金融日報（$dateText $what）"
-if ($Mode -eq "open" -and -not $Test) {
-    [System.IO.File]::WriteAllText($SentPath, (@{ open = $todayKey } | ConvertTo-Json), (New-Object System.Text.UTF8Encoding($false)))
+if (-not $Test) {
+    $sentLog[$Mode] = $todayKey
+    [System.IO.File]::WriteAllText($SentPath, ($sentLog | ConvertTo-Json), (New-Object System.Text.UTF8Encoding($false)))
 }

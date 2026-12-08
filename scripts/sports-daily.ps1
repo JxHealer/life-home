@@ -15,6 +15,14 @@ $tw = [TimeSpan]::FromHours(8)
 $now = [DateTimeOffset]::UtcNow.ToOffset($tw)
 $today = $now.Date
 $week = "日一二三四五六"
+$SentPath = Join-Path $PSScriptRoot "../data/sports-sent.json"
+$todayKey = $now.ToString("yyyy-MM-dd")
+
+# 電腦和 GitHub 都會執行，一天只發一則；GitHub 拖到半夜才跑的也不發（早上會再跑）
+if (-not $Test -and -not $DryRun) {
+    if ($now.Hour -lt 6) { Write-Host "還沒早上 6 點，不發送"; exit 0 }
+    if ((Test-Path $SentPath) -and ((Get-Content $SentPath -Raw -Encoding UTF8 | ConvertFrom-Json).day -eq "d$todayKey")) { Write-Host "今天已經發過，不重複發送"; exit 0 }
+}
 $icon = @{ basketball = "🏀"; volleyball = "🏐"; baseball = "⚾" }
 
 $fields = @()
@@ -67,7 +75,7 @@ if ($fields.Count -eq 0 -and $warn.Count -eq 0) { Write-Host "今天和昨天都
 $dayText = "{0:M/d}（{1}）" -f $targetDay, $week[[int]$targetDay.DayOfWeek]
 $desc = if ($todayCount -gt 0) { "$dayText 共 **$todayCount 場** 比賽" } else { "$dayText 沒有比賽" }
 if ($warn.Count -gt 0) { $desc += "`n`n⚠️ " + ($warn -join "`n⚠️ ") }
-$desc += "`n`n☁️ 雲端通知"
+$desc += "`n`n$(if ($env:LIFE_PC) { "💻 電腦通知" } else { "☁️ 雲端通知" })"
 $prefix = if ($Test) { "🧪【測試】" } else { "" }
 $title = "$($prefix)🏟️ 今日賽程｜$dayText"
 
@@ -80,4 +88,5 @@ if ($DryRun) {
 } else {
     Send-Discord -Channel sports -Color 0xF5A524 -Title $title -Description $desc -Fields $fields
     Write-Host "已發送：$title"
+    if (-not $Test -and -not $DryRun) { [System.IO.File]::WriteAllText($SentPath, (@{ day = "d$todayKey" } | ConvertTo-Json), (New-Object System.Text.UTF8Encoding($false))) }
 }

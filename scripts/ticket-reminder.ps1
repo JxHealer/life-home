@@ -4,7 +4,9 @@
 # 用法：./scripts/ticket-reminder.ps1 [-Test]
 #   -Test：不管時間，把下一個開賣項目發一則【測試】通知，不記錄為已通知
 
-param([switch]$Test)
+#   -Exact：電腦每 10 分鐘準時檢查時用，提醒時間抓得比較準（2 小時前、1 小時前）
+
+param([switch]$Test, [switch]$Exact)
 
 $ErrorActionPreference = "Stop"
 . "$PSScriptRoot/discord.ps1"
@@ -46,10 +48,12 @@ if ($Test) {
     # 每一筆只發「目前所在的那一段」：剩 90～150 分鐘發 2 小時提醒，剩 90 分鐘內發 1 小時提醒
     # （GitHub 實際約 45–75 分鐘才檢查一次，所以範圍放寬，寧可早一點收到）
     # 1 小時提醒的紀錄沿用原本的 key，2 小時提醒在前面加 "2h|"（清理舊紀錄時看的是最後一段的時間）
+    $lim1 = if ($Exact) { 65 } else { 90 }
+    $lim2 = if ($Exact) { 125 } else { 150 }
     foreach ($it in $items.Values) {
         $left = ($it.start - $now).TotalMinutes
         if ($left -le 0) { continue }
-        $stage = if ($left -le 90) { $Stages[1] } elseif ($left -le 150) { $Stages[0] } else { $null }
+        $stage = if ($left -le $lim1) { $Stages[1] } elseif ($left -le $lim2) { $Stages[0] } else { $null }
         if ($stage -and ($stage.prefix + $it.key) -notin $sent) { $due += @{ item = $it; stage = $stage } }
     }
 }
@@ -60,7 +64,7 @@ foreach ($d in $due) {
     $channel = switch ($it.category) { { $_ -in "idol", "stayc" } { "idol" } "pogo" { "pogo" } "pikmin" { "pikmin" } default { "game" } }
     $local = $it.start.ToOffset([TimeSpan]::FromHours(8))
     $mins = [math]::Max(0, [math]::Round(($it.start - $now).TotalMinutes))
-    $desc = "**{0}**`n{1}`n`n⏰ **{2:M/d}（{3}）{2:HH:mm}** 開賣，大約還有 **{4} 分鐘**`n`n☁️ 雲端通知" -f $it.who, $it.label, $local, $week[[int]$local.DayOfWeek], $mins
+    $desc = "**{0}**`n{1}`n`n⏰ **{2:M/d}（{3}）{2:HH:mm}** 開賣，大約還有 **{4} 分鐘**`n`n{5}" -f $it.who, $it.label, $local, $week[[int]$local.DayOfWeek], $mins, $(if ($env:LIFE_PC) { "💻 電腦通知" } else { "☁️ 雲端通知" })
     $fields = @(@{ name = "場次"; value = (($it.titles | Select-Object -Unique) -join "`n"); inline = $false })
     if ($it.url) { $fields += @{ name = "購票網站"; value = $it.url; inline = $false } }
     $prefix = if ($Test) { "🧪【測試】" } else { "" }

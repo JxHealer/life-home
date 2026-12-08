@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 用最新的發送紀錄，避免和電腦重複發
 
       - name: 發送開盤前參考
         shell: pwsh
