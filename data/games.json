@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-07T19:45:42.3025970+08:00",
+    "updatedAt":  "2026-12-08T09:27:42.7097950+08:00",
     "events":  [
                    {
                        "id":  "pogo-tropical-paradise-2026",
@@ -131,7 +131,7 @@
                        "end":  "2026-12-16T23:59:00+08:00",
                        "allDay":  false,
                        "tzName":  null,
-                       "highlight":  null
+                       "highlight":  "每晚 17:00–21:00 小隕星更容易出現｜新核心顏色首次登場"
                    },
                    {
                        "id":  "pogo-raid-day-2026-12-19",
@@ -230,16 +230,16 @@
                        "highlight":  "首次：假日服飾的蔓藤怪、帕底亞烏波 ✨｜首次異色：小炭仔｜超級冰鬼護可升「超級頂尖級」"
                    },
                    {
-                       "id":  "pogo-duolingo-2026",
-                       "title":  "Pokémon GO × Duolingo 聯名",
+                       "id":  "pogo-december-schedule-2026",
+                       "title":  "12 月團戰／聚焦時刻／極巨排程",
                        "category":  "pogo",
-                       "status":  "verified",
+                       "status":  "unverified",
                        "region":  "global",
-                       "start":  "2026-11-17T09:00:00+08:00",
+                       "start":  "2026-12-01T00:00:00+08:00",
                        "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
+                       "allDay":  true,
                        "tzName":  null,
-                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pikmin-holiday-2026",
@@ -254,28 +254,16 @@
                        "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "id":  "pogo-duolingo-2026",
+                       "title":  "Pokémon GO × Duolingo 聯名",
                        "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
-                   },
-                   {
-                       "id":  "pikmin-walkanytime-oceanexpo-2026",
-                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
-                       "category":  "pikmin",
                        "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-10-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
+                       "region":  "global",
+                       "start":  "2026-11-17T09:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
                        "allDay":  false,
-                       "tzName":  "沖繩",
-                       "highlight":  null
+                       "tzName":  null,
+                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
                    },
                    {
                        "id":  "pikmin-walkanytime-hakodate-2026",
@@ -288,6 +276,18 @@
                        "allDay":  false,
                        "tzName":  "函館",
                        "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-oceanexpo-2026",
+                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-10-07T09:00:00+09:00",
+                       "end":  "2026-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "沖繩",
+                       "highlight":  null
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
@@ -317,13 +317,13 @@
                        "id":  "pogo-new-year-2027",
                        "title":  "2027 新年活動",
                        "category":  "pogo",
-                       "status":  "unverified",
+                       "status":  "verified",
                        "region":  "global",
                        "start":  "2026-12-29T10:00:00+08:00",
                        "end":  "2027-01-04T20:00:00+08:00",
                        "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "細節還沒公布"
+                       "highlight":  "免費三選一限時調查｜凱西、長尾怪手、球球海獅異色機率提高｜必定亮晶晶交換上限 45→55 隻"
                    },
                    {
                        "id":  "pikmin-lafayette-paris-2026",
@@ -374,6 +374,30 @@
                        "highlight":  "免費！異色未知圖騰 N／R／U＋2 個限時調查"
                    },
                    {
+                       "id":  "pogo-adidas-2026",
+                       "title":  "Pokémon GO × adidas 聯名",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2026-09-25T10:00:00+08:00",
+                       "end":  "2027-01-15T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "線上代碼 GOADIDAS 免費換鞋子｜指定門市領限時調查：外套、帽子、路卡利歐"
+                   },
+                   {
+                       "id":  "pogo-cd-2027-01-16",
+                       "title":  "1 月社群日",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-01-16T00:00:00+08:00",
+                       "end":  "2027-01-16T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "1/16（六）社群日，主角與時間尚未公布"
+                   },
+                   {
                        "id":  "pikmin-seedling-boost-2026",
                        "title":  "花苗加成（迎接神秘洞窟）",
                        "category":  "pikmin",
@@ -384,6 +408,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "探測器每次保證 2 株花苗｜花苗成長快 10%"
+                   },
+                   {
+                       "id":  "pogo-max-battle-day-2027-01-23",
+                       "title":  "極巨對戰日（1 月）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-01-23T00:00:00+08:00",
+                       "end":  "2027-01-23T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "1/23（六）極巨對戰日，主角與時間尚未公布"
                    },
                    {
                        "id":  "pogo-run30-hongkong-2027",
@@ -398,10 +434,22 @@
                        "highlight":  "免費！異色未知圖騰 N／R／U＋2 個限時調查"
                    },
                    {
+                       "id":  "pogo-super-mega-raid-day-2027-01-30",
+                       "title":  "極致超級團體戰日（1/30）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-01-30T00:00:00+08:00",
+                       "end":  "2027-01-30T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "1/30（六）極致超級團體戰日，主角與時間尚未公布"
+                   },
+                   {
                        "id":  "pogo-pokepark-kanto-articuno-2026",
                        "title":  "PokéPark KANTO × Pokémon GO：急凍鳥團體戰（背卡）",
                        "category":  "pogo",
-                       "status":  "confirmed",
+                       "status":  "verified",
                        "region":  "overseas",
                        "start":  "2026-10-01T10:00:00+09:00",
                        "end":  "2027-01-31T18:00:00+09:00",
@@ -420,6 +468,30 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "免費限時調查：可達鴨、瑪力露、戴派對帽的傑尼龜｜4 個城市另有尋寶活動"
+                   },
+                   {
+                       "id":  "pogo-cd-2027-02-06",
+                       "title":  "2 月社群日",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-02-06T00:00:00+08:00",
+                       "end":  "2027-02-06T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "2/6（六）社群日，主角與時間尚未公布"
+                   },
+                   {
+                       "id":  "pogo-raid-day-2027-02-13",
+                       "title":  "團體戰日（2 月）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-02-13T00:00:00+08:00",
+                       "end":  "2027-02-13T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "2/13（六）團體戰日，主角與時間尚未公布"
                    },
                    {
                        "id":  "pogo-go-tour-2027-kaohsiung",
