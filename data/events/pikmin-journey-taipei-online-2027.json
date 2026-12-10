@@ -1,0 +1,15 @@
+{
+    "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
+    "subject":  "售票活動",
+    "category":  "pikmin",
+    "status":  "verified",
+    "tickets":  [
+                    {
+                        "label":  "遊戲內商店等官方商店",
+                        "start":  "2026-12-10T10:00:00+08:00",
+                        "end":  "2027-02-21T21:59:00+08:00",
+                        "note":  "NT$330，票數不限",
+                        "url":  "https://pikminbloom.com/zh_hant/news/feb27-challengeanywhere"
+                    }
+                ]
+}

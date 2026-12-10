@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-10T09:42:47.3503881+08:00",
+    "updatedAt":  "2026-12-10T11:47:07.5607088+08:00",
     "events":  [
                    {
                        "id":  "pikmin-secret-caves-2026",
@@ -206,18 +206,6 @@
                        "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
-                       "id":  "pogo-duolingo-2026",
-                       "title":  "Pokémon GO × Duolingo 聯名",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-17T09:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
-                   },
-                   {
                        "id":  "pikmin-holiday-2026",
                        "title":  "佳節活動：手搖鈴飾品皮克敏",
                        "category":  "pikmin",
@@ -230,16 +218,16 @@
                        "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
-                       "id":  "pikmin-walkanytime-oceanexpo-2026",
-                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
-                       "category":  "pikmin",
+                       "id":  "pogo-duolingo-2026",
+                       "title":  "Pokémon GO × Duolingo 聯名",
+                       "category":  "pogo",
                        "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-10-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
+                       "region":  "global",
+                       "start":  "2026-11-17T09:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
                        "allDay":  false,
-                       "tzName":  "沖繩",
-                       "highlight":  null
+                       "tzName":  null,
+                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
                    },
                    {
                        "id":  "pikmin-walkanytime-hakodate-2026",
@@ -252,6 +240,18 @@
                        "allDay":  false,
                        "tzName":  "函館",
                        "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-oceanexpo-2026",
+                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-10-07T09:00:00+09:00",
+                       "end":  "2026-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "沖繩",
+                       "highlight":  null
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
@@ -422,6 +422,18 @@
                        "highlight":  "1/30（六）極致超級團體戰日，主角與時間尚未公布"
                    },
                    {
+                       "id":  "pikmin-journey-taipei-2027",
+                       "title":  "🎟️ Pikmin Bloom Journey 2027 in 臺北（實體）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "taiwan",
+                       "start":  "2027-01-30T09:00:00+08:00",
+                       "end":  "2027-01-31T18:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "1/30 或 1/31 擇一天｜NT$590｜白色「玫瑰花結」飾品皮克敏、特殊地點飾品皮克敏、紀念品"
+                   },
+                   {
                        "id":  "pogo-pokepark-kanto-articuno-2026",
                        "title":  "PokéPark KANTO × Pokémon GO：急凍鳥團體戰（背卡）",
                        "category":  "pogo",
@@ -480,6 +492,18 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
+                   },
+                   {
+                       "id":  "pikmin-journey-taipei-online-2027",
+                       "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-02-19T09:00:00+08:00",
+                       "end":  "2027-02-21T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "2/19–2/21｜NT$330｜不用到現場｜白色「玫瑰花結」飾品皮克敏"
                    },
                    {
                        "id":  "pogo-go-tour-2027-global",

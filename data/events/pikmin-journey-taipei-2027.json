@@ -1,0 +1,15 @@
+{
+    "title":  "🎟️ Pikmin Bloom Journey 2027 in 臺北（實體）",
+    "subject":  "售票活動",
+    "category":  "pikmin",
+    "status":  "verified",
+    "tickets":  [
+                    {
+                        "label":  "Pikmin Bloom App 內購票（挑戰列表→參加活動）",
+                        "start":  "2026-12-10T10:00:00+08:00",
+                        "end":  "2027-01-31T15:59:00+08:00",
+                        "note":  "NT$590；每天限量；活動當天 15:59 停售",
+                        "url":  "https://pikminbloom.com/zh_hant/pikmin-journey-2027-taipei"
+                    }
+                ]
+}
