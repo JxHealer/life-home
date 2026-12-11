@@ -1,0 +1,19 @@
+{
+    "title":  "IU 2027 WORLD TOUR CONCERT 高雄場 Day 1",
+    "subject":  "IU",
+    "category":  "idol",
+    "status":  "verified",
+    "tickets":  [
+                    {
+                        "label":  "UAENA 9 期會員優先購（需先在 Berriz 登記）",
+                        "note":  "12/26 08:00 截止",
+                        "start":  "2026-12-25T12:00:00+08:00",
+                        "url":  "https://tixcraft.com"
+                    },
+                    {
+                        "label":  "一般售票",
+                        "start":  "2026-12-26T12:00:00+08:00",
+                        "url":  "https://tixcraft.com"
+                    }
+                ]
+}
