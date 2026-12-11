@@ -1,18 +1,6 @@
 {
-    "updatedAt":  "2026-12-10T11:47:07.5607088+08:00",
+    "updatedAt":  "2026-12-11T11:08:04.5819885+08:00",
     "events":  [
-                   {
-                       "id":  "pikmin-secret-caves-2026",
-                       "title":  "新玩法「神秘洞窟」上線",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-09T09:00:00+08:00",
-                       "end":  "2026-12-09T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "等級 20 解鎖：派皮克敏下洞窟打原生生物、收集寶物"
-                   },
                    {
                        "id":  "pogo-pc-bangkok-opening-2026",
                        "title":  "Pokémon Center 曼谷開幕紀念活動（泰國限定）",
@@ -482,18 +470,6 @@
                        "highlight":  "2/13（六）團體戰日，主角與時間尚未公布"
                    },
                    {
-                       "id":  "pogo-go-tour-2027-kaohsiung",
-                       "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "taiwan",
-                       "start":  "2027-02-19T00:00:00+08:00",
-                       "end":  "2027-02-21T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
-                   },
-                   {
                        "id":  "pikmin-journey-taipei-online-2027",
                        "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
                        "category":  "pikmin",
@@ -504,6 +480,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "2/19–2/21｜NT$330｜不用到現場｜白色「玫瑰花結」飾品皮克敏"
+                   },
+                   {
+                       "id":  "pogo-go-tour-2027-kaohsiung",
+                       "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "taiwan",
+                       "start":  "2027-02-19T00:00:00+08:00",
+                       "end":  "2027-02-21T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
                    },
                    {
                        "id":  "pogo-go-tour-2027-global",
@@ -564,6 +552,18 @@
                        "allDay":  true,
                        "tzName":  "日本",
                        "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮（預估）"
+                   },
+                   {
+                       "id":  "pogo-gwangju-fossil-museum-2026",
+                       "title":  "🦴 寶可夢化石博物館 in 光州（Pokémon GO 活動）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-18T09:00:00+09:00",
+                       "end":  "2027-08-31T18:00:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "韓國時間",
+                       "highlight":  "挖掘隊皮卡丘 ✨、超級化石翼龍團體戰、化石寶可夢｜免費限時調查"
                    },
                    {
                        "id":  "pogo-ana-blue-jet-2026",
