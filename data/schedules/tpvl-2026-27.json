@@ -3,7 +3,7 @@
   "sport": "volleyball",
   "name": "TPVL 2026-27",
   "sourceUrl": "https://tpvl.tw/schedule",
-  "updatedAt": "2026-12-12 19:47",
+  "updatedAt": "2026-12-13 17:31",
   "games": [
     {
       "id": "tpvl-2026-27-g1",
@@ -312,7 +312,9 @@
       "home": "臺中連莊",
       "away": "臺北伊斯特",
       "venue": "國立臺灣體育運動大學體育館",
-      "status": "live",
+      "status": "final",
+      "hs": 2,
+      "as": 3,
       "ticket": "https://www.famiticket.com.tw/Home/Activity/Info/MABNAE8AbwBqAG0AQgAvADMAWQB3AHYAawAyAGEARQB2AFcARQB3AGEAUwBvAHMATgBoAHgAagBTAFYARgBLAFEAZwB4ADEASABMAGsAagB5ACsAUQA9AA2"
     },
     {
@@ -323,7 +325,9 @@
       "home": "台鋼天鷹",
       "away": "桃園獵光雲豹",
       "venue": "高雄市鳳山體育館",
-      "status": "scheduled",
+      "status": "final",
+      "hs": 3,
+      "as": 0,
       "ticket": "https://ticket-tsgskyhawks.tsgsports.tw/buyTicket?activityId=AC_260818MD3564&eventSessionId=TSGSKYHAWKS_2627_REG_G27&activityType=1&step=select-area"
     },
     {
@@ -334,7 +338,7 @@
       "home": "臺中連莊",
       "away": "新竹可利工程師",
       "venue": "國立臺灣體育運動大學體育館",
-      "status": "scheduled",
+      "status": "live",
       "ticket": "https://www.famiticket.com.tw/Home/Activity/Info/MABNAE8AbwBqAG0AQgAvADMAWQB3AHYAawAyAGEARQB2AFcARQB3AGEAUwBvAHMATgBoAHgAagBTAFYARgBLAFEAZwB4ADEASABMAGsAagB5ACsAUQA9AA2"
     },
     {

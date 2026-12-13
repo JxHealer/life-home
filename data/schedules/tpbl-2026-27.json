@@ -3,7 +3,7 @@
   "sport": "basketball",
   "name": "TPBL 2026-27",
   "sourceUrl": "https://tpbl.basketball/schedule",
-  "updatedAt": "2026-12-12 19:47",
+  "updatedAt": "2026-12-13 17:31",
   "games": [
     {
       "id": "tpbl-27542",
@@ -351,7 +351,9 @@
       "home": "新北中信特攻",
       "away": "高雄全家海神",
       "venue": "新莊體育館",
-      "status": "scheduled",
+      "status": "final",
+      "hs": 103,
+      "as": 108,
       "ticket": "https://tix.ctbcsports.com/DEA/UTK0101_"
     },
     {
