@@ -1,4 +1,4 @@
-﻿# 球賽日報：每天早上把「今天的比賽」和「昨天的比分」發到 Discord #球賽
+﻿# 球賽日報：當天有比賽時，早上把「今天的比賽」和「昨天的比分」發到 Discord #球賽（當天沒比賽就不發）
 # 賽程在 data/schedules/*.json（build-schedules.ps1 從官網抓）。所有球隊的所有比賽都列出來。
 # 由 GitHub Actions 執行（.github/workflows/sports.yml），不消耗 Claude 用量。
 # 用法：./scripts/sports-daily.ps1 [-Test] [-DryRun]
@@ -27,7 +27,7 @@ $icon = @{ basketball = "🏀"; volleyball = "🏐"; baseball = "⚾" }
 
 $fields = @()
 $warn = @()
-$todayCount = 0
+$todayCount = 0; $playCount = 0
 $targetDay = $today
 
 $leagues = @()
@@ -54,6 +54,7 @@ foreach ($lg in $leagues) {
     foreach ($g in $lg.games) {
         $st = [DateTimeOffset]::Parse($g.start).ToOffset($tw)
         if ($st.Date -eq $targetDay) {
+            if ($g.status -notin "postponed", "cancelled") { $playCount++ }
             $extra = switch ($g.status) { "postponed" { "（延賽）" } "cancelled" { "（取消）" } default { "" } }
             $todayLines += "``{0:HH:mm}`` {1} vs {2}（主）{3}`n　📍{4}" -f $st, $g.away, $g.home, $extra, $g.venue
         } elseif ($st.Date -eq $today.AddDays(-1) -and $g.status -eq "final" -and $null -ne $g.hs) {
@@ -70,7 +71,8 @@ foreach ($lg in $leagues) {
     }
 }
 
-if ($fields.Count -eq 0 -and $warn.Count -eq 0) { Write-Host "今天和昨天都沒有比賽，不發通知"; exit 0 }
+# 只在當天確定有比賽（延賽、取消不算）時才發通知
+if ($playCount -eq 0) { Write-Host "今天沒有比賽，不發通知"; exit 0 }
 
 $dayText = "{0:M/d}（{1}）" -f $targetDay, $week[[int]$targetDay.DayOfWeek]
 $desc = if ($todayCount -gt 0) { "$dayText 共 **$todayCount 場** 比賽" } else { "$dayText 沒有比賽" }
