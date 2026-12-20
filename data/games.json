@@ -1,42 +1,6 @@
 {
-    "updatedAt":  "2026-12-15T12:47:48.0342317+08:00",
+    "updatedAt":  "2026-12-21T06:09:49.9002018+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-champions-celebration-2026",
-                       "title":  "《Pokémon Champions》聯名活動",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-08T10:00:00+08:00",
-                       "end":  "2026-12-14T20:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "5 星輪替：拉帝亞斯、拉帝歐斯、席多藍恩、聖劍士三劍客、雷吉艾勒奇、雷吉鐸拉戈｜補給站較易遇到變隱龍"
-                   },
-                   {
-                       "id":  "pogo-minior-geminids-2026",
-                       "title":  "流星雨：雙子座（小隕星）",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-11T17:00:00+08:00",
-                       "end":  "2026-12-16T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "每晚 17:00–21:00 小隕星更容易出現｜新核心顏色首次登場"
-                   },
-                   {
-                       "id":  "pogo-raid-day-2026-12-19",
-                       "title":  "複製特別團體戰日（裝甲超夢）",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-19T00:00:00+08:00",
-                       "end":  "2026-12-19T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "14:00–17:00 5 星：裝甲超夢（會精神擊破）｜其他時段：複製皮卡丘、妙蛙花、噴火龍、水箭龜"
-                   },
                    {
                        "id":  "pogo-indonesia-journey-2026",
                        "title":  "皮卡丘印尼之旅 2026（Pikachu\u0027s Indonesia Journey）",
@@ -122,16 +86,28 @@
                        "highlight":  "首次：假日服飾的蔓藤怪、帕底亞烏波 ✨｜首次異色：小炭仔｜超級冰鬼護可升「超級頂尖級」"
                    },
                    {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "id":  "pogo-raid-lugia-2026-12",
+                       "title":  "洛奇亞 5 星團體戰（週三團體戰時間 12/23）",
                        "category":  "pogo",
                        "status":  "unverified",
                        "region":  "global",
+                       "start":  "2026-12-23T06:00:00+08:00",
+                       "end":  "2026-12-29T22:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "5 星：洛奇亞｜12/23（三）18:00–19:00 團體戰時間"
+                   },
+                   {
+                       "id":  "pikmin-holiday-2026",
+                       "title":  "佳節活動：手搖鈴飾品皮克敏",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
                        "start":  "2026-12-01T00:00:00+08:00",
                        "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
+                       "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
                        "id":  "pogo-duolingo-2026",
@@ -146,16 +122,16 @@
                        "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
                    },
                    {
-                       "id":  "pikmin-holiday-2026",
-                       "title":  "佳節活動：手搖鈴飾品皮克敏",
-                       "category":  "pikmin",
-                       "status":  "verified",
+                       "id":  "pogo-december-schedule-2026",
+                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "category":  "pogo",
+                       "status":  "unverified",
                        "region":  "global",
                        "start":  "2026-12-01T00:00:00+08:00",
                        "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
+                       "allDay":  true,
                        "tzName":  null,
-                       "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pikmin-walkanytime-hakodate-2026",
@@ -183,15 +159,15 @@
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
-                       "title":  "經典社群日（1 月）",
+                       "title":  "經典社群日：木守宮（1 月）",
                        "category":  "pogo",
                        "status":  "verified",
                        "region":  "global",
-                       "start":  "2027-01-02T00:00:00+08:00",
-                       "end":  "2027-01-02T23:59:00+08:00",
-                       "allDay":  true,
+                       "start":  "2027-01-02T14:00:00+08:00",
+                       "end":  "2027-01-02T17:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "1/2（六）經典社群日，主角與時間尚未公布"
+                       "highlight":  "14:00–17:00｜主角：木守宮 ✨｜蜥蜴王學會瘋狂植物"
                    },
                    {
                        "id":  "pogo-festival-walk-hk-2026",
@@ -243,15 +219,15 @@
                    },
                    {
                        "id":  "pogo-super-mega-raid-day-2027-01-09",
-                       "title":  "極致超級團體戰日（1 月）",
+                       "title":  "雪妖女極致超級團體戰日",
                        "category":  "pogo",
                        "status":  "verified",
                        "region":  "global",
-                       "start":  "2027-01-09T00:00:00+08:00",
-                       "end":  "2027-01-09T23:59:00+08:00",
-                       "allDay":  true,
+                       "start":  "2027-01-09T14:00:00+08:00",
+                       "end":  "2027-01-09T17:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "1/9（六）極致超級團體戰日，主角與時間尚未公布"
+                       "highlight":  "14:00–17:00｜首次：超級雪妖女 ✨｜可升「超級頂尖級」學會氣象球＋"
                    },
                    {
                        "id":  "pogo-run30-thailand-2027",
@@ -278,6 +254,18 @@
                        "highlight":  "體育場內補給站、道館、團體戰；可能有體育場背卡皮卡丘"
                    },
                    {
+                       "id":  "pogo-winter-marathon-warmup-2027",
+                       "title":  "冬季遠足：暖身",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-05T10:00:00+08:00",
+                       "end":  "2027-01-11T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "首次異色：拳拳蛸｜免費限時調查：神奇糖果 20、糖果 XL 10｜GO Pass 孵蛋距離 1/2"
+                   },
+                   {
                        "id":  "pogo-adidas-2026",
                        "title":  "Pokémon GO × adidas 聯名",
                        "category":  "pogo",
@@ -291,15 +279,39 @@
                    },
                    {
                        "id":  "pogo-cd-2027-01-16",
-                       "title":  "1 月社群日",
+                       "title":  "1 月社群日：炭小侍",
                        "category":  "pogo",
                        "status":  "verified",
                        "region":  "global",
-                       "start":  "2027-01-16T00:00:00+08:00",
-                       "end":  "2027-01-16T23:59:00+08:00",
-                       "allDay":  true,
+                       "start":  "2027-01-16T14:00:00+08:00",
+                       "end":  "2027-01-16T17:00:00+08:00",
+                       "allDay":  false,
                        "tzName":  null,
-                       "highlight":  "1/16（六）社群日，主角與時間尚未公布"
+                       "highlight":  "14:00–17:00｜主角：炭小侍 ✨｜進化紅蓮鎧騎（鎧農炮）／蒼炎刃鬼（悔念劍）"
+                   },
+                   {
+                       "id":  "pogo-max-compensation-2027-01-17",
+                       "title":  "極巨對戰補償活動（超極巨化千面避役）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-17T14:00:00+08:00",
+                       "end":  "2027-01-17T17:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "14:00–17:00｜受影響地區補償｜所有能量點出現超極巨化對戰"
+                   },
+                   {
+                       "id":  "pogo-choose-path-2027-01-12",
+                       "title":  "自選限時調查（夢途漫漫）1/12 週",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-12T10:00:00+08:00",
+                       "end":  "2027-01-18T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "三選一：探索／捕捉／對戰 路線的限時調查"
                    },
                    {
                        "id":  "pikmin-seedling-boost-2026",
@@ -336,6 +348,18 @@
                        "allDay":  true,
                        "tzName":  "香港",
                        "highlight":  "免費！異色未知圖騰 N／R／U＋2 個限時調查"
+                   },
+                   {
+                       "id":  "pogo-gone-fishing-2027",
+                       "title":  "出門釣魚中",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-19T10:00:00+08:00",
+                       "end":  "2027-01-25T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "首次：弱丁魚（小隊合作）｜首次異色：米立龍｜雨露誘餌吸引拉普拉斯、暴鯉龍"
                    },
                    {
                        "id":  "pogo-super-mega-raid-day-2027-01-30",
@@ -384,6 +408,30 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "免費限時調查：可達鴨、瑪力露、戴派對帽的傑尼龜｜4 個城市另有尋寶活動"
+                   },
+                   {
+                       "id":  "pogo-choose-path-2027-01-26",
+                       "title":  "自選限時調查（夢途漫漫）1/26 週",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-26T10:00:00+08:00",
+                       "end":  "2027-02-01T20:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "三選一：探索／捕捉／對戰 路線的限時調查"
+                   },
+                   {
+                       "id":  "pogo-go-pass-jan-2027",
+                       "title":  "GO Pass：1 月",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-05T10:00:00+08:00",
+                       "end":  "2027-02-02T10:00:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "免費版可遇見萊希拉姆 ✨｜豪華版終極獎勵：亮晶晶首飾"
                    },
                    {
                        "id":  "pogo-cd-2027-02-06",
@@ -446,18 +494,6 @@
                        "highlight":  "每天 10:00–18:00，免費可玩｜首次：屬性：空、銀伴戰獸｜5 星：屬性：空、四隻卡璞、露奈雅拉（六）、索爾迦雷歐（日）"
                    },
                    {
-                       "id":  "pikmin-jr-tokaido-2026",
-                       "title":  "東海道新幹線：與皮克敏一起車站漫步",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-20T00:00:00+09:00",
-                       "end":  "2027-02-28T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "日本",
-                       "highlight":  "金色票券飾品（走 3,000 步）＋照片鈕扣徽章（滑 2 個聯名點）＋各點明信片"
-                   },
-                   {
                        "id":  "pogo-observatory-nagasaki-2026",
                        "title":  "寶可夢天文台 × Pokémon GO：長崎場（背景皮皮）",
                        "category":  "pogo",
@@ -468,6 +504,18 @@
                        "allDay":  true,
                        "tzName":  "日本",
                        "highlight":  "會場轉補給站拿田野調查 → 特殊背景皮皮（預估）"
+                   },
+                   {
+                       "id":  "pikmin-jr-tokaido-2026",
+                       "title":  "東海道新幹線：與皮克敏一起車站漫步",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-11-20T00:00:00+09:00",
+                       "end":  "2027-02-28T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "日本",
+                       "highlight":  "金色票券飾品（走 3,000 步）＋照片鈕扣徽章（滑 2 個聯名點）＋各點明信片"
                    },
                    {
                        "id":  "pogo-apac-mall-2026",
