@@ -1,30 +1,6 @@
 {
-    "updatedAt":  "2026-12-28T08:20:48.0001709+08:00",
+    "updatedAt":  "2026-12-30T12:22:10.7884800+08:00",
     "events":  [
-                   {
-                       "id":  "pikmin-vivocity-sg-2026",
-                       "title":  "新加坡怡豐城 超級瑪利歐節日活動",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-13T10:00:00+08:00",
-                       "end":  "2026-12-27T22:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  "新加坡",
-                       "highlight":  "藍色超級瑪利歐鑰匙圈飾品＋明信片｜12/1 起另加紅色照片鈕扣徽章"
-                   },
-                   {
-                       "id":  "pogo-winter-holiday-2026",
-                       "title":  "冬日假期 2026",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-22T10:00:00+08:00",
-                       "end":  "2026-12-28T20:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "首次：假日服飾的蔓藤怪、帕底亞烏波 ✨｜首次異色：小炭仔｜超級冰鬼護可升「超級頂尖級」"
-                   },
                    {
                        "id":  "pogo-raid-lugia-2026-12",
                        "title":  "洛奇亞 5 星團體戰（週三團體戰時間 12/23）",
@@ -36,18 +12,6 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "5 星：洛奇亞｜12/23（三）18:00–19:00 團體戰時間"
-                   },
-                   {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pogo-duolingo-2026",
@@ -62,6 +26,18 @@
                        "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
                    },
                    {
+                       "id":  "pogo-december-schedule-2026",
+                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "global",
+                       "start":  "2026-12-01T00:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
+                   },
+                   {
                        "id":  "pikmin-holiday-2026",
                        "title":  "佳節活動：手搖鈴飾品皮克敏",
                        "category":  "pikmin",
@@ -74,18 +50,6 @@
                        "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
-                       "id":  "pikmin-walkanytime-oceanexpo-2026",
-                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-10-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "沖繩",
-                       "highlight":  null
-                   },
-                   {
                        "id":  "pikmin-walkanytime-hakodate-2026",
                        "title":  "漫步各地迷你活動：北海道 函館元町地區（免費）",
                        "category":  "pikmin",
@@ -96,6 +60,18 @@
                        "allDay":  false,
                        "tzName":  "函館",
                        "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-oceanexpo-2026",
+                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-10-07T09:00:00+09:00",
+                       "end":  "2026-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "沖繩",
+                       "highlight":  null
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
@@ -446,18 +422,6 @@
                        "highlight":  "曼谷限定配色 PokéXciting! 皮卡丘 ✨｜集章趣＋兩個免費限時調查｜地點待公布"
                    },
                    {
-                       "id":  "pogo-go-tour-2027-kaohsiung",
-                       "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "taiwan",
-                       "start":  "2027-02-19T00:00:00+08:00",
-                       "end":  "2027-02-21T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
-                   },
-                   {
                        "id":  "pikmin-journey-taipei-online-2027",
                        "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
                        "category":  "pikmin",
@@ -468,6 +432,18 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "2/19–2/21｜NT$330｜不用到現場｜白色「玫瑰花結」飾品皮克敏"
+                   },
+                   {
+                       "id":  "pogo-go-tour-2027-kaohsiung",
+                       "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "taiwan",
+                       "start":  "2027-02-19T00:00:00+08:00",
+                       "end":  "2027-02-21T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
                    },
                    {
                        "id":  "pogo-go-tour-2027-global",
@@ -482,18 +458,6 @@
                        "highlight":  "每天 10:00–18:00，免費可玩｜首次：屬性：空、銀伴戰獸｜5 星：屬性：空、四隻卡璞、露奈雅拉（六）、索爾迦雷歐（日）"
                    },
                    {
-                       "id":  "pikmin-jr-tokaido-2026",
-                       "title":  "東海道新幹線：與皮克敏一起車站漫步",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-11-20T00:00:00+09:00",
-                       "end":  "2027-02-28T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "日本",
-                       "highlight":  "金色票券飾品（走 3,000 步）＋照片鈕扣徽章（滑 2 個聯名點）＋各點明信片"
-                   },
-                   {
                        "id":  "pogo-observatory-nagasaki-2026",
                        "title":  "寶可夢天文台 × Pokémon GO：長崎場（背景皮皮）",
                        "category":  "pogo",
@@ -504,6 +468,18 @@
                        "allDay":  true,
                        "tzName":  "日本",
                        "highlight":  "會場附近轉活動補給站拿田野調查 → 特殊背景皮皮 ✨"
+                   },
+                   {
+                       "id":  "pikmin-jr-tokaido-2026",
+                       "title":  "東海道新幹線：與皮克敏一起車站漫步",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-11-20T00:00:00+09:00",
+                       "end":  "2027-02-28T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "日本",
+                       "highlight":  "金色票券飾品（走 3,000 步）＋照片鈕扣徽章（滑 2 個聯名點）＋各點明信片"
                    },
                    {
                        "id":  "pogo-apac-mall-2026",
