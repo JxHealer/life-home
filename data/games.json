@@ -1,18 +1,6 @@
 {
-    "updatedAt":  "2026-12-30T12:22:10.7884800+08:00",
+    "updatedAt":  "2026-12-31T08:16:59.6161318+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-raid-lugia-2026-12",
-                       "title":  "洛奇亞 5 星團體戰（週三團體戰時間 12/23）",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-23T06:00:00+08:00",
-                       "end":  "2026-12-29T22:00:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "5 星：洛奇亞｜12/23（三）18:00–19:00 團體戰時間"
-                   },
                    {
                        "id":  "pogo-duolingo-2026",
                        "title":  "Pokémon GO × Duolingo 聯名",
@@ -24,18 +12,6 @@
                        "allDay":  false,
                        "tzName":  null,
                        "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
-                   },
-                   {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pikmin-holiday-2026",
@@ -50,16 +26,16 @@
                        "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
                    },
                    {
-                       "id":  "pikmin-walkanytime-hakodate-2026",
-                       "title":  "漫步各地迷你活動：北海道 函館元町地區（免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-12-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "函館",
-                       "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
+                       "id":  "pogo-december-schedule-2026",
+                       "title":  "12 月團戰／聚焦時刻／極巨排程",
+                       "category":  "pogo",
+                       "status":  "unverified",
+                       "region":  "global",
+                       "start":  "2026-12-01T00:00:00+08:00",
+                       "end":  "2026-12-31T23:59:00+08:00",
+                       "allDay":  true,
+                       "tzName":  null,
+                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
                    },
                    {
                        "id":  "pikmin-walkanytime-oceanexpo-2026",
@@ -72,6 +48,18 @@
                        "allDay":  false,
                        "tzName":  "沖繩",
                        "highlight":  null
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-hakodate-2026",
+                       "title":  "漫步各地迷你活動：北海道 函館元町地區（免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-07T09:00:00+09:00",
+                       "end":  "2026-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "函館",
+                       "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
                    },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
