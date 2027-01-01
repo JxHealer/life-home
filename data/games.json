@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2026-12-31T08:17:10.5510812+08:00",
+    "updatedAt":  "2027-01-01T19:21:09.6535821+08:00",
     "events":  [
                    {
                        "id":  "pogo-duolingo-2026",
@@ -410,18 +410,6 @@
                        "highlight":  "曼谷限定配色 PokéXciting! 皮卡丘 ✨｜集章趣＋兩個免費限時調查｜地點待公布"
                    },
                    {
-                       "id":  "pikmin-journey-taipei-online-2027",
-                       "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2027-02-19T09:00:00+08:00",
-                       "end":  "2027-02-21T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "2/19–2/21｜NT$330｜不用到現場｜白色「玫瑰花結」飾品皮克敏"
-                   },
-                   {
                        "id":  "pogo-go-tour-2027-kaohsiung",
                        "title":  "⭐ Pokémon GO Tour 2027：阿羅拉 高雄場（現場活動）",
                        "category":  "pogo",
@@ -432,6 +420,18 @@
                        "allDay":  true,
                        "tzName":  null,
                        "highlight":  "🎫 12/3 已開賣，單日票 NT$818｜首次：屬性：空、銀伴戰獸、異色毒貝比｜5 星：屬性：空、索爾迦雷歐、露奈雅拉"
+                   },
+                   {
+                       "id":  "pikmin-journey-taipei-online-2027",
+                       "title":  "🎟️ Pikmin Bloom Journey 2027：臺北（+周邊）各地挑戰（線上）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "global",
+                       "start":  "2027-02-19T09:00:00+08:00",
+                       "end":  "2027-02-21T23:59:00+08:00",
+                       "allDay":  false,
+                       "tzName":  null,
+                       "highlight":  "2/19–2/21｜NT$330｜不用到現場｜白色「玫瑰花結」飾品皮克敏"
                    },
                    {
                        "id":  "pogo-go-tour-2027-global",
@@ -516,6 +516,54 @@
                        "allDay":  false,
                        "tzName":  "日本",
                        "highlight":  "機場團體戰：藍色彩繪機背卡的傑尼龜 ✨｜到機場可領限時調查"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-oceanexpo-2027",
+                       "title":  "漫步各地迷你活動：沖繩 海洋博公園 2027（免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-01T00:00:00+09:00",
+                       "end":  "2027-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "沖繩",
+                       "highlight":  "2027 年重新開放｜免費｜滑 4 個特殊地點拿金色花苗＋2027 徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-sapporo-2027",
+                       "title":  "漫步各地：札幌 Pikmin Bloom Tour 2027（700 金幣）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-01T00:00:00+09:00",
+                       "end":  "2027-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "札幌",
+                       "highlight":  "2027 年重新開放｜700 金幣票券｜滑 7 個特殊地點拿明信片＋2027 徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-yokosuka-2027",
+                       "title":  "漫步各地：橫須賀 Pikmin Bloom Tour 2027（700 金幣）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-01T00:00:00+09:00",
+                       "end":  "2027-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "橫須賀",
+                       "highlight":  "2027 年重新開放｜700 金幣票券｜滑 7 個特殊地點拿明信片＋2027 徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-hakodate-2027",
+                       "title":  "漫步各地迷你活動：北海道 函館元町地區 2027（免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-01T00:00:00+09:00",
+                       "end":  "2027-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "函館",
+                       "highlight":  "2027 年重新開放｜免費｜滑 5 個特殊地點拿金色花苗＋2027 徽章"
                    }
                ]
 }
