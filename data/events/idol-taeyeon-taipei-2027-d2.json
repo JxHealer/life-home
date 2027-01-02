@@ -1,0 +1,14 @@
+{
+    "title":  "太妍 TAEYEON CONCERT - F.L.Y. 台北場 Day 2（加場）",
+    "subject":  "太妍 TAEYEON",
+    "category":  "idol",
+    "status":  "verified",
+    "tickets":  [
+                    {
+                        "label":  "加場一般售票",
+                        "note":  "每人每場限購 4 張",
+                        "start":  "2027-01-08T18:00:00+08:00",
+                        "url":  "https://tixcraft.com/activity/detail/27_taeyeon"
+                    }
+                ]
+}

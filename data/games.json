@@ -1,66 +1,6 @@
 {
-    "updatedAt":  "2027-01-01T19:21:09.6535821+08:00",
+    "updatedAt":  "2027-01-02T09:04:36.5728713+08:00",
     "events":  [
-                   {
-                       "id":  "pogo-duolingo-2026",
-                       "title":  "Pokémon GO × Duolingo 聯名",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-11-17T09:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "Duolingo 上課 7 天換限時調查：特別背卡的皮卡丘、喵喵、聒噪鳥、路卡利歐｜12/21 前要開始"
-                   },
-                   {
-                       "id":  "pikmin-holiday-2026",
-                       "title":  "佳節活動：手搖鈴飾品皮克敏",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  false,
-                       "tzName":  null,
-                       "highlight":  "首次：手搖鈴飾品皮克敏（8 款）｜2025 裝飾、裝飾球飾品皮克敏回歸"
-                   },
-                   {
-                       "id":  "pogo-december-schedule-2026",
-                       "title":  "12 月團戰／聚焦時刻／極巨排程",
-                       "category":  "pogo",
-                       "status":  "unverified",
-                       "region":  "global",
-                       "start":  "2026-12-01T00:00:00+08:00",
-                       "end":  "2026-12-31T23:59:00+08:00",
-                       "allDay":  true,
-                       "tzName":  null,
-                       "highlight":  "傳說：雷吉鐸拉戈→聯名活動輪替→鳳王→洛奇亞→靈獸三雲｜暗影帝牙盧卡"
-                   },
-                   {
-                       "id":  "pikmin-walkanytime-oceanexpo-2026",
-                       "title":  "漫步各地迷你活動：沖繩 海洋博公園（現場限定・免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-10-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "沖繩",
-                       "highlight":  null
-                   },
-                   {
-                       "id":  "pikmin-walkanytime-hakodate-2026",
-                       "title":  "漫步各地迷你活動：北海道 函館元町地區（免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-12-07T09:00:00+09:00",
-                       "end":  "2026-12-31T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "函館",
-                       "highlight":  "滑 5 個特殊地點拿金色花苗（金色禮物貼紙・白色）＋當地活動徽章"
-                   },
                    {
                        "id":  "pogo-cd-classic-2027-01-02",
                        "title":  "經典社群日：木守宮（1 月）",
@@ -446,18 +386,6 @@
                        "highlight":  "每天 10:00–18:00，免費可玩｜首次：屬性：空、銀伴戰獸｜5 星：屬性：空、四隻卡璞、露奈雅拉（六）、索爾迦雷歐（日）"
                    },
                    {
-                       "id":  "pogo-observatory-nagasaki-2026",
-                       "title":  "寶可夢天文台 × Pokémon GO：長崎場（背景皮皮）",
-                       "category":  "pogo",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2026-12-25T00:00:00+09:00",
-                       "end":  "2027-02-28T23:59:00+09:00",
-                       "allDay":  true,
-                       "tzName":  "日本",
-                       "highlight":  "會場附近轉活動補給站拿田野調查 → 特殊背景皮皮 ✨"
-                   },
-                   {
                        "id":  "pikmin-jr-tokaido-2026",
                        "title":  "東海道新幹線：與皮克敏一起車站漫步",
                        "category":  "pikmin",
@@ -468,6 +396,18 @@
                        "allDay":  false,
                        "tzName":  "日本",
                        "highlight":  "金色票券飾品（走 3,000 步）＋照片鈕扣徽章（滑 2 個聯名點）＋各點明信片"
+                   },
+                   {
+                       "id":  "pogo-observatory-nagasaki-2026",
+                       "title":  "寶可夢天文台 × Pokémon GO：長崎場（背景皮皮）",
+                       "category":  "pogo",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2026-12-25T00:00:00+09:00",
+                       "end":  "2027-02-28T23:59:00+09:00",
+                       "allDay":  true,
+                       "tzName":  "日本",
+                       "highlight":  "會場附近轉活動補給站拿田野調查 → 特殊背景皮皮 ✨"
                    },
                    {
                        "id":  "pogo-apac-mall-2026",
@@ -518,18 +458,6 @@
                        "highlight":  "機場團體戰：藍色彩繪機背卡的傑尼龜 ✨｜到機場可領限時調查"
                    },
                    {
-                       "id":  "pikmin-walkanytime-oceanexpo-2027",
-                       "title":  "漫步各地迷你活動：沖繩 海洋博公園 2027（免費）",
-                       "category":  "pikmin",
-                       "status":  "verified",
-                       "region":  "overseas",
-                       "start":  "2027-01-01T00:00:00+09:00",
-                       "end":  "2027-12-31T23:59:00+09:00",
-                       "allDay":  false,
-                       "tzName":  "沖繩",
-                       "highlight":  "2027 年重新開放｜免費｜滑 4 個特殊地點拿金色花苗＋2027 徽章"
-                   },
-                   {
                        "id":  "pikmin-walkanytime-sapporo-2027",
                        "title":  "漫步各地：札幌 Pikmin Bloom Tour 2027（700 金幣）",
                        "category":  "pikmin",
@@ -540,6 +468,18 @@
                        "allDay":  false,
                        "tzName":  "札幌",
                        "highlight":  "2027 年重新開放｜700 金幣票券｜滑 7 個特殊地點拿明信片＋2027 徽章"
+                   },
+                   {
+                       "id":  "pikmin-walkanytime-hakodate-2027",
+                       "title":  "漫步各地迷你活動：北海道 函館元町地區 2027（免費）",
+                       "category":  "pikmin",
+                       "status":  "verified",
+                       "region":  "overseas",
+                       "start":  "2027-01-01T00:00:00+09:00",
+                       "end":  "2027-12-31T23:59:00+09:00",
+                       "allDay":  false,
+                       "tzName":  "函館",
+                       "highlight":  "2027 年重新開放｜免費｜滑 5 個特殊地點拿金色花苗＋2027 徽章"
                    },
                    {
                        "id":  "pikmin-walkanytime-yokosuka-2027",
@@ -554,16 +494,16 @@
                        "highlight":  "2027 年重新開放｜700 金幣票券｜滑 7 個特殊地點拿明信片＋2027 徽章"
                    },
                    {
-                       "id":  "pikmin-walkanytime-hakodate-2027",
-                       "title":  "漫步各地迷你活動：北海道 函館元町地區 2027（免費）",
+                       "id":  "pikmin-walkanytime-oceanexpo-2027",
+                       "title":  "漫步各地迷你活動：沖繩 海洋博公園 2027（免費）",
                        "category":  "pikmin",
                        "status":  "verified",
                        "region":  "overseas",
                        "start":  "2027-01-01T00:00:00+09:00",
                        "end":  "2027-12-31T23:59:00+09:00",
                        "allDay":  false,
-                       "tzName":  "函館",
-                       "highlight":  "2027 年重新開放｜免費｜滑 5 個特殊地點拿金色花苗＋2027 徽章"
+                       "tzName":  "沖繩",
+                       "highlight":  "2027 年重新開放｜免費｜滑 4 個特殊地點拿金色花苗＋2027 徽章"
                    }
                ]
 }
